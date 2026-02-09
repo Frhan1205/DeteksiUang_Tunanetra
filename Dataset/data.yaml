@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['Rp. 1.000', 'Rp. 10.000', 'Rp. 100.000', 'Rp. 2.000', 'Rp. 20.000', 'Rp. 5.000', 'Rp. 50.000']
+
+roboflow:
+  workspace: dataset-uang-rupiah-2022
+  project: deteksi-uang-kertas-rupiah-crtaw-qunyj
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dataset-uang-rupiah-2022/deteksi-uang-kertas-rupiah-crtaw-qunyj/dataset/1
